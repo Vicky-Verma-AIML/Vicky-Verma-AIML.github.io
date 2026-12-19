@@ -230,7 +230,7 @@ document.addEventListener('DOMContentLoaded', () => {
       stack: 'Python, Streamlit, Scikit-learn, NumPy, Pandas',
       description: 'An interactive Streamlit web application and clinical decision-support classifier predicting cardiovascular disease risk from diagnostic patient metrics. Implements mean imputation, IQR outlier filtering, StandardScaler normalization, and a custom L2-regularized Logistic Regression model built from scratch in NumPy.',
       img: 'assets/heart-disease.jpg',
-      demo: '#',
+      demo: 'https://vicky-heart-disease-prediction.streamlit.app/',
       github: 'https://github.com/Vicky-Verma-AIML/heart-disease-prediction'
     },
     '3': {
