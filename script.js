@@ -218,10 +218,10 @@ document.addEventListener('DOMContentLoaded', () => {
     '1': {
       title: 'Real-Time Yoga Pose Detection',
       category: 'Computer Vision',
-      stack: 'Python, YOLO, MediaPipe, OpenCV, NumPy',
-      description: 'An automated computer vision system analyzing yoga posture and body alignment in real time. Features a dual-model pipeline using YOLO for human figure boundary detection and MediaPipe Pose for 33-landmark coordinate localization. Joint vector angles are calculated dynamically via geometric formulas, running at 30+ FPS on a standard CPU to offer instant posture alignment feedback.',
+      stack: 'MediaPipe BlazePose, WebAssembly, JavaScript, Python, OpenCV, Streamlit',
+      description: 'A real-time yoga pose detection and posture correction web application powered by MediaPipe BlazePose (33 body landmarks) and trigonometric joint-angle analysis. Classifies Mountain, Tree, and Cobra poses across live webcam streams, uploaded photos/videos, and 1-click samples while delivering live joint telemetry and posture alignment tips directly in the browser.',
       img: 'assets/yoga-pose.jpg',
-      demo: '#',
+      demo: 'https://vicky-verma-aiml.github.io/YOGA-Pose-detection/',
       github: 'https://github.com/Vicky-Verma-AIML/YOGA-Pose-detection'
     },
     '2': {
