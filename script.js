@@ -236,10 +236,10 @@ document.addEventListener('DOMContentLoaded', () => {
     '3': {
       title: 'IoT Speed Breaker Detection System',
       category: 'IoT & Signals',
-      stack: 'Python, Flask, Leaflet.js, HTML5/CSS3, IMU Telemetry',
-      description: 'A road anomaly detection system utilizing real-world tri-axial accelerometer and gyroscope data from smartphone sensors. Processes telemetry inputs through rolling-window Z-score calculations (best threshold 3.3, amplitude 1.5) to achieve orientation-independent outlier detection. Filters turns and maneuvers using gyroscopic signals to plot validated bumps on a Leaflet map view.',
+      stack: 'Kotlin Android, Leaflet.js, Web IMU API, Python, Flask',
+      description: 'An end-to-end smartphone IoT system for detecting and geo-tagging road anomalies using tri-axial accelerometer, gyroscope, and GPS telemetry. Includes a Kotlin Android foreground sensor collector (BumpDetectorApp) plus a live smartphone-first web analyzer and GPS scanner using rolling-window Z-score normalization (3.3 threshold), amplitude gating, and gyroscopic turn rejection.',
       img: 'assets/project3.png',
-      demo: '#',
+      demo: 'https://vicky-verma-aiml.github.io/iot-speed-breaker-detection/',
       github: 'https://github.com/Vicky-Verma-AIML/iot-speed-breaker-detection'
     },
     '4': {
