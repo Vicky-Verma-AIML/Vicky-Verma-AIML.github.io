@@ -1,424 +1,361 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" data-theme="dark">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vicky Verma | AIML Engineer & Freelance Developer</title>
-  <meta name="description" content="Portfolio of Vicky Verma, an AI & ML engineer specializing in computer vision, machine learning models, and autonomous reinforcement learning control agents. Ready for freelance opportunities.">
-  <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Vicky Verma &mdash; AI / ML Engineer</title>
+  <meta name="description" content="Portfolio of Vicky Verma, AI & ML Engineer & Teaching Faculty specializing in Computer Vision, Reinforcement Learning, and Applied ML Systems." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
-  <!-- Background decorative grid overlay -->
-  <div class="grid-overlay"></div>
+  <header class="topbar" id="header-nav">
+    <div class="container nav-inner">
+      <a href="#hero" class="brand">
+        <span class="brand-mark">VV</span>
+        <span class="brand-name">Vicky Verma</span>
+      </a>
 
-  <!-- Header Section -->
-  <header id="header-nav">
-    <div class="container nav-container">
-      <a href="#hero" class="logo" id="logo-link">VICKY.V</a>
-      
-      <nav class="nav-links">
-        <a href="#hero" class="nav-item active" id="nav-hero">Home</a>
-        <a href="#about" class="nav-item" id="nav-about">About</a>
-        <a href="#timeline" class="nav-item" id="nav-timeline">Timeline</a>
-        <a href="#projects" class="nav-item" id="nav-projects">Projects</a>
-        <a href="#contact" class="nav-item" id="nav-contact">Contact</a>
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#projects" class="nav-item active">Projects</a>
+        <a href="#experience" class="nav-item">Experience &amp; Awards</a>
+        <a href="#skills" class="nav-item">Stack</a>
+        <a href="#contact" class="nav-item">Contact</a>
       </nav>
 
-      <!-- Theme Switcher -->
-      <div class="theme-selector" id="theme-control">
-        <div class="theme-indicator" id="theme-slide"></div>
-        <button class="theme-btn" id="theme-btn-dark" title="Dark Theme" aria-label="Dark Theme">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"></path></svg>
+      <div class="nav-actions">
+        <button type="button" id="theme-toggle" class="icon-btn" aria-label="Toggle Light/Dark Theme" title="Toggle Light/Dark Theme">
+          <span id="theme-label">Light</span>
         </button>
-        <button class="theme-btn" id="theme-btn-light" title="Light Theme" aria-label="Light Theme">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="5"></circle><line x1="12" y1="1" x2="12" y2="3"></line><line x1="12" y1="21" x2="12" y2="23"></line><line x1="4.22" y1="4.22" x2="5.64" y2="5.64"></line><line x1="18.36" y1="18.36" x2="19.78" y2="19.78"></line><line x1="1" y1="12" x2="3" y2="12"></line><line x1="21" y1="12" x2="23" y2="12"></line><line x1="4.22" y1="19.78" x2="5.64" y2="18.36"></line><line x1="18.36" y1="5.64" x2="19.78" y2="4.22"></line></svg>
-        </button>
-        <button class="theme-btn" id="theme-btn-cyber" title="Cyberpunk Theme" aria-label="Cyberpunk Theme">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><polyline points="4 17 10 11 4 5"></polyline><line x1="12" y1="19" x2="20" y2="19"></line></svg>
-        </button>
+        <a href="https://github.com/Vicky-Verma-AIML" target="_blank" rel="noopener" class="btn btn-sm btn-ghost">GitHub</a>
+        <a href="https://www.linkedin.com/in/vicky-verma-460379369" target="_blank" rel="noopener" class="btn btn-sm btn-primary">LinkedIn</a>
       </div>
     </div>
   </header>
 
-  <!-- Main Content -->
   <main>
-    
-    <!-- Hero Section -->
-    <section id="hero">
-      <div class="container hero-content">
-        <div class="hero-text">
-          <h3>Hello, World.</h3>
-          <h1>I'm Vicky Verma</h1>
-          <div class="dynamic-txt-box">
-            <span class="dynamic-txt" id="typing-element">AIML Engineer</span>
-          </div>
-          <p class="hero-description">
-            I design and build production-grade intelligent systems sitting at the intersection of computer vision, predictive analytics, and autonomous reinforcement learning control agents.
+    <!-- HERO -->
+    <section id="hero" class="hero-section">
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="eyebrow">M.Sc. AI &amp; ML &bull; Teaching Faculty, Gujarat University &bull; Ahmedabad, India</div>
+          <h1>Vicky Verma</h1>
+          <p class="hero-lead">
+            AI &amp; Machine Learning Engineer building verifiable systems across <strong>Computer Vision</strong>, <strong>Reinforcement Learning</strong>, and <strong>Signal Processing</strong> &mdash; deployed end-to-end from edge Android sensors and PyTorch models to live browser inference.
           </p>
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary" id="hero-cta-projects">View Projects</a>
-            <a href="#contact" class="btn btn-secondary" id="hero-cta-contact">Let's Connect</a>
+          <div class="hero-cta">
+            <a href="#projects" class="btn btn-primary">Explore 4 Live Systems</a>
+            <a href="#contact" class="btn btn-secondary">Get in Touch</a>
           </div>
         </div>
-        <div class="hero-art">
-          <div class="art-glow-ring"></div>
-          <div class="art-card">
-            <!-- Avatar Image -->
-            <img src="assets/avatar.png" alt="Vicky Verma Portrait Avatar" id="avatar-image">
+
+        <aside class="hero-summary-card" aria-label="Engineering Highlights">
+          <div class="card-kicker">ENGINEERING SNAPSHOT</div>
+          <div class="stat-list">
+            <div class="stat-row">
+              <span class="stat-k">Production Systems</span>
+              <strong class="stat-v">4 Deployed Live Apps (Web + Cloud + Android)</strong>
+            </div>
+            <div class="stat-row">
+              <span class="stat-k">Awards &amp; Recognition</span>
+              <strong class="stat-v">Best Deeptech Startup (MIT IPS 2026) &bull; Runner-Up (UDGAM 2026)</strong>
+            </div>
+            <div class="stat-row">
+              <span class="stat-k">Teaching &amp; Research</span>
+              <strong class="stat-v">Postgraduate Faculty (NLP &amp; Math), Gujarat University</strong>
+            </div>
+            <div class="stat-row">
+              <span class="stat-k">Education</span>
+              <strong class="stat-v">M.Sc. AI &amp; ML (First Class, 74.50%) &bull; B.Sc. Mathematics</strong>
+            </div>
           </div>
-        </div>
+        </aside>
       </div>
     </section>
 
-    <!-- About & Skills Section -->
-    <section id="about">
+    <!-- PROJECTS -->
+    <section id="projects" class="section-block">
       <div class="container">
-        <h2 class="section-title">About & Skills</h2>
-        <div class="about-grid">
-          <div class="about-text">
-            <p>
-              I am an Artificial Intelligence & Machine Learning Specialist holding a Master's degree (M.Sc.) in AIML from Gujarat University. I specialize in designing and deploying end-to-end intelligent models that solve real-world industry challenges.
-            </p>
-            <p>
-              My expertise covers constructing robust computer vision networks (using YOLO and MediaPipe), statistical signal processing systems for IoT telemetry data, and training autonomous decision-making agents via Reinforcement Learning (DQN, SAC, PPO).
-            </p>
-            <p>
-              I am highly focused on writing clean, production-grade Python code, optimization of deep learning inference rates, and building clean interfaces to visualize predictive data.
-            </p>
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">SELECTED WORK</div>
+            <h2>Deployed AI &amp; ML Systems</h2>
           </div>
-          <div class="skills-wrapper">
-            <h3>Proficiency Checklist</h3>
-            <div class="skills-list">
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>Computer Vision & Object Tracking</span>
-                  <span>95%</span>
-                </div>
-                <div class="skill-bar-bg">
-                  <div class="skill-bar-fill" data-progress="95%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>Machine Learning & Preprocessing</span>
-                  <span>92%</span>
-                </div>
-                <div class="skill-bar-bg">
-                  <div class="skill-bar-fill" data-progress="92%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>Reinforcement Learning & Deep Learning</span>
-                  <span>88%</span>
-                </div>
-                <div class="skill-bar-bg">
-                  <div class="skill-bar-fill" data-progress="88%"></div>
-                </div>
-              </div>
-              <div class="skill-item">
-                <div class="skill-info">
-                  <span>Signal Processing & Data Analysis</span>
-                  <span>90%</span>
-                </div>
-                <div class="skill-bar-bg">
-                  <div class="skill-bar-fill" data-progress="90%"></div>
-                </div>
-              </div>
-            </div>
+          <div class="filter-bar" id="project-filters" role="group" aria-label="Filter projects by domain">
+            <button type="button" class="filter-btn active" data-filter="all">All (4)</button>
+            <button type="button" class="filter-btn" data-filter="rl">Reinforcement Learning</button>
+            <button type="button" class="filter-btn" data-filter="cv">Computer Vision</button>
+            <button type="button" class="filter-btn" data-filter="iot">IoT &amp; Signals</button>
+            <button type="button" class="filter-btn" data-filter="ml">Applied ML</button>
           </div>
         </div>
-      </div>
-    </section>
 
-    <!-- Interactive Timeline Section -->
-    <section id="timeline">
-      <div class="container">
-        <h2 class="section-title">Milestone Timeline</h2>
-        
-        <!-- Timeline Filter Controls -->
-        <div class="filter-container" id="timeline-filters">
-          <button class="filter-btn active" data-filter="all" id="btn-tl-all">All Milestones</button>
-          <button class="filter-btn" data-filter="edu" id="btn-tl-edu">Education</button>
-          <button class="filter-btn" data-filter="project" id="btn-tl-proj">Key Academic Projects</button>
-        </div>
-
-        <!-- The Timeline structure -->
-        <div class="timeline" id="timeline-wrapper">
-          
-          <!-- Timeline Item 1 -->
-          <div class="timeline-item" data-category="edu">
-            <div class="timeline-content">
-              <div class="timeline-date">2024 - 2026</div>
-              <h3 class="timeline-title">M.Sc. in Artificial Intelligence & Machine Learning</h3>
-              <h4 class="timeline-subtitle">Gujarat University, Department of Computer Science</h4>
-              <p class="timeline-desc">Specialized in deep learning architectures, reinforcement learning models, and advanced computer vision modules. Achieved Sem 1: 70.38% and Sem 2: 72.76%.</p>
-            </div>
-          </div>
-
-          <!-- Timeline Item 2 -->
-          <div class="timeline-item" data-category="project">
-            <div class="timeline-content">
-              <div class="timeline-date">2026</div>
-              <h3 class="timeline-title">Intelligent Traffic Control Agent Developer</h3>
-              <h4 class="timeline-subtitle">M.Sc. Semester 4 Capstone Project</h4>
-              <p class="timeline-desc">Architected a YOLOv8 and BYTETracker pipeline integrated with DQN/SAC decision loops, simulating autonomous green phase signal optimization at intersections.</p>
-            </div>
-          </div>
-
-          <!-- Timeline Item 3 -->
-          <div class="timeline-item" data-category="project">
-            <div class="timeline-content">
-              <div class="timeline-date">2025</div>
-              <h3 class="timeline-title">IoT Speed Breaker Detection Developer</h3>
-              <h4 class="timeline-subtitle">M.Sc. Semester 3 Capstone Project</h4>
-              <p class="timeline-desc">Designed a smartphone telemetry processor using Z-score moving average calculations and gyroscope filtering to map road anomalies in real time.</p>
-            </div>
-          </div>
-
-          <!-- Timeline Item 4 -->
-          <div class="timeline-item" data-category="edu">
-            <div class="timeline-content">
-              <div class="timeline-date">2018 - 2021</div>
-              <h3 class="timeline-title">Bachelor of Science in Mathematics</h3>
-              <h4 class="timeline-subtitle">Gujarat Art and Science College, Ahmedabad</h4>
-              <p class="timeline-desc">Acquired strong mathematical foundations in linear algebra, multivariable calculus, probability models, and numeric computation algorithms. Graduated with CGPA: 6.12.</p>
-            </div>
-          </div>
-
-        </div>
-      </div>
-    </section>
-
-    <!-- Interactive Projects Showcase Section -->
-    <section id="projects">
-      <div class="container">
-        <h2 class="section-title">Selected Projects</h2>
-
-        <!-- Projects Filter Controls -->
-        <div class="filter-container" id="project-filters">
-          <button class="filter-btn active" data-filter="all" id="btn-proj-all">All Projects</button>
-          <button class="filter-btn" data-filter="cv" id="btn-proj-cv">Computer Vision</button>
-          <button class="filter-btn" data-filter="ml" id="btn-proj-ml">Machine Learning</button>
-          <button class="filter-btn" data-filter="iot" id="btn-proj-iot">IoT & Signals</button>
-          <button class="filter-btn" data-filter="rl" id="btn-proj-rl">Reinforcement Learning</button>
-        </div>
-
-        <!-- Projects Grid -->
         <div class="projects-grid" id="projects-grid-wrapper">
-          
-          <!-- Project 1 -->
-          <div class="project-card" data-category="cv" data-project-id="1">
-            <div class="project-img-wrapper">
-              <img src="assets/yoga-pose.jpg" alt="Real-Time Yoga Pose Detection Preview">
-              <div class="project-card-overlay">
-                <span>View Details</span>
+          <!-- Project 4 featured first (newest capstone / award winner) -->
+          <article class="project-card" data-category="rl" data-project-id="4">
+            <div class="card-media">
+              <img src="assets/traffic-rl.jpg" alt="CV-RL Traffic Control Agent Simulation Interface" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="domain-tag">Reinforcement Learning &bull; CV</span>
+                <span class="award-pill">MIT IPS 2026 &amp; UDGAM 2026</span>
+              </div>
+              <h3>CV-RL Traffic Control Agent (4-Phase N&rarr;S&rarr;E&rarr;W)</h3>
+              <p>Open 4-video COCO/YOLOv8 vehicle flow extractor paired with a closed-loop 4-phase traffic simulator training DQN, D3QN, PPO, and SAC neural agents cleanly against Webster Fixed-Time (-21% to -45% wait time).</p>
+              <div class="tech-row">
+                <span>YOLOv8</span><span>BYTETracker</span><span>Gymnasium</span><span>SAC / PPO / DQN</span>
+              </div>
+              <div class="card-actions">
+                <a href="https://vicky-verma-aiml.github.io/cv-rl-traffic-control-agent/" target="_blank" rel="noopener" class="btn btn-xs btn-primary">Live App &nearr;</a>
+                <a href="https://github.com/Vicky-Verma-AIML/cv-rl-traffic-control-agent" target="_blank" rel="noopener" class="btn btn-xs btn-ghost">GitHub</a>
+                <button type="button" class="btn btn-xs btn-secondary details-btn" data-project-id="4">Architecture</button>
               </div>
             </div>
-            <div class="project-info">
-              <span class="project-category">Computer Vision</span>
-              <h3 class="project-title">Real-Time Yoga Pose Detection</h3>
-              <p class="project-desc">A deep learning pose classification system that processes webcam streams to extract joint angles and analyze alignment in real time.</p>
-              <div class="project-tags">
-                <span class="project-tag">MediaPipe</span>
-                <span class="project-tag">WebAssembly</span>
-                <span class="project-tag">OpenCV</span>
-                <span class="project-tag">Python</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Project 2 -->
-          <div class="project-card" data-category="ml" data-project-id="2">
-            <div class="project-img-wrapper">
-              <img src="assets/heart-disease.jpg" alt="Heart Disease Prediction Model Preview">
-              <div class="project-card-overlay">
-                <span>View Details</span>
-              </div>
-            </div>
-            <div class="project-info">
-              <span class="project-category">Machine Learning</span>
-              <h3 class="project-title">Heart Disease Prediction Model</h3>
-              <p class="project-desc">A binary classification clinical helper predicting cardiovascular presence from standard diagnostic telemetry metrics.</p>
-              <div class="project-tags">
-                <span class="project-tag">Streamlit</span>
-                <span class="project-tag">Scikit-learn</span>
-                <span class="project-tag">NumPy</span>
-                <span class="project-tag">Pandas</span>
-              </div>
-            </div>
-          </div>
+          </article>
 
           <!-- Project 3 -->
-          <div class="project-card" data-category="iot" data-project-id="3">
-            <div class="project-img-wrapper">
-              <img src="assets/project3.png" alt="IoT Speed Breaker Detection System Screenshot">
-              <div class="project-card-overlay">
-                <span>View Details</span>
+          <article class="project-card" data-category="iot" data-project-id="3">
+            <div class="card-media">
+              <img src="assets/project3.png" alt="IoT Speed Breaker Detection Telemetry Map" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="domain-tag">IoT Telemetry &bull; Mobile</span>
+                <span class="metric-pill">4,023 Samples &bull; 2.21 G</span>
+              </div>
+              <h3>IoT Speed Breaker Detection &amp; Driver Alert System</h3>
+              <p>3-stage smartphone road safety pipeline combining a Kotlin Android sensor collector, rolling Z-score + gyro turn filter on Leaflet maps, and real-time Haversine GPS proximity alerts before bumps.</p>
+              <div class="tech-row">
+                <span>Kotlin Android</span><span>Flask</span><span>Leaflet.js</span><span>Web IMU</span>
+              </div>
+              <div class="card-actions">
+                <a href="https://vicky-verma-aiml.github.io/iot-speed-breaker-detection/" target="_blank" rel="noopener" class="btn btn-xs btn-primary">Live App &nearr;</a>
+                <a href="https://github.com/Vicky-Verma-AIML/iot-speed-breaker-detection" target="_blank" rel="noopener" class="btn btn-xs btn-ghost">GitHub</a>
+                <button type="button" class="btn btn-xs btn-secondary details-btn" data-project-id="3">Architecture</button>
               </div>
             </div>
-            <div class="project-info">
-              <span class="project-category">IoT & Signals</span>
-              <h3 class="project-title">IoT Speed Breaker Detection</h3>
-              <p class="project-desc">Orientation-independent road anomaly detector utilizing moving-window Z-scores on smartphone IMU sensor metrics.</p>
-              <div class="project-tags">
-                <span class="project-tag">Kotlin Android</span>
-                <span class="project-tag">Z-Score Normalization</span>
-                <span class="project-tag">Leaflet GPS Map</span>
-                <span class="project-tag">Web IMU Scanner</span>
-              </div>
-            </div>
-          </div>
+          </article>
 
-          <!-- Project 4 -->
-          <div class="project-card" data-category="rl" data-project-id="4">
-            <div class="project-img-wrapper">
-              <img src="assets/traffic-rl.jpg" alt="CV-RL Traffic Control Agent Preview">
-              <div class="project-card-overlay">
-                <span>View Details</span>
+          <!-- Project 1 -->
+          <article class="project-card" data-category="cv" data-project-id="1">
+            <div class="card-media">
+              <img src="assets/yoga-pose.jpg" alt="Real-Time Yoga Pose Detection Pose Landmarks" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="domain-tag">Computer Vision &bull; Pose AI</span>
+                <span class="metric-pill">95%+ / 5s Hold</span>
+              </div>
+              <h3>Real-Time Yoga Pose Detection &amp; Voice Coach</h3>
+              <p>MediaPipe 33-landmark BlazePose web &amp; Python coach with prone/upright orientation gating, 0&ndash;100% alignment scoring, spoken Voice Coach feedback, and a 5-second hold completion check at &ge;95%.</p>
+              <div class="tech-row">
+                <span>MediaPipe</span><span>WebAssembly</span><span>OpenCV</span><span>Streamlit</span>
+              </div>
+              <div class="card-actions">
+                <a href="https://vicky-verma-aiml.github.io/YOGA-Pose-detection/" target="_blank" rel="noopener" class="btn btn-xs btn-primary">Live App &nearr;</a>
+                <a href="https://github.com/Vicky-Verma-AIML/YOGA-Pose-detection" target="_blank" rel="noopener" class="btn btn-xs btn-ghost">GitHub</a>
+                <button type="button" class="btn btn-xs btn-secondary details-btn" data-project-id="1">Architecture</button>
               </div>
             </div>
-            <div class="project-info">
-              <span class="project-category">Reinforcement Learning</span>
-              <h3 class="project-title">CV-RL Traffic Control Agent</h3>
-              <p class="project-desc">Self-learning signal control agent using YOLOv8, BYTETracker, and DQN models to dynamically adjust green light cycles.</p>
-              <div class="project-tags">
-                <span class="project-tag">YOLOv8</span>
-                <span class="project-tag">Live Web COCO</span>
-                <span class="project-tag">SAC / PPO / DQN</span>
-                <span class="project-tag">Adaptive Signals</span>
-              </div>
-            </div>
-          </div>
+          </article>
 
+          <!-- Project 2 -->
+          <article class="project-card" data-category="ml" data-project-id="2">
+            <div class="card-media">
+              <img src="assets/heart-disease.jpg" alt="Heart Disease Clinical Risk Prediction App" loading="lazy" />
+            </div>
+            <div class="card-body">
+              <div class="card-meta-row">
+                <span class="domain-tag">Applied Machine Learning</span>
+                <span class="metric-pill">~85% UCI Accuracy</span>
+              </div>
+              <h3>Heart Disease Risk Prediction App</h3>
+              <p>Clinical decision-support classifier powered by a custom L2-regularized Logistic Regression model built from scratch in NumPy with IQR outlier removal and StandardScaler normalization.</p>
+              <div class="tech-row">
+                <span>Python</span><span>NumPy</span><span>Scikit-learn</span><span>Streamlit</span>
+              </div>
+              <div class="card-actions">
+                <a href="https://vicky-heart-disease-prediction.streamlit.app/" target="_blank" rel="noopener" class="btn btn-xs btn-primary">Live App &nearr;</a>
+                <a href="https://github.com/Vicky-Verma-AIML/heart-disease-prediction" target="_blank" rel="noopener" class="btn btn-xs btn-ghost">GitHub</a>
+                <button type="button" class="btn btn-xs btn-secondary details-btn" data-project-id="2">Architecture</button>
+              </div>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
-    <!-- Animated Contact Form Section -->
-    <section id="contact">
-      <div class="container contact-container">
-        
-        <div class="contact-info">
-          <h3>Let's collaborate.</h3>
-          <p>Have an interesting machine learning prompt, pipeline challenge, or contract freelance role? Drop a message, and let's build something exceptional.</p>
-          
-          <div class="contact-details">
-            <div class="contact-detail-item">
-              <div class="contact-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-              </div>
-              <div class="contact-detail-text">
-                <h4>Email</h4>
-                <p><a href="mailto:vermavicky8363328@gmail.com">vermavicky8363328@gmail.com</a></p>
-              </div>
-            </div>
-            
-            <div class="contact-detail-item">
-              <div class="contact-icon">
-                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
-              </div>
-              <div class="contact-detail-text">
-                <h4>Location</h4>
-                <p>Ahmedabad, Gujarat, India</p>
-              </div>
-            </div>
+    <!-- EXPERIENCE, EDUCATION & CERTIFICATIONS -->
+    <section id="experience" class="section-block alt-surface">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">BACKGROUND</div>
+            <h2>Experience, Education &amp; Recognition</h2>
           </div>
         </div>
 
-        <div class="contact-form">
-          <form id="portfolio-contact-form" novalidate>
-            <div class="form-group">
-              <input type="text" id="contact-name" class="form-input" placeholder=" " required>
-              <label for="contact-name" class="form-label">Full Name</label>
-              <span class="error-msg" id="name-error">Please enter your name (min. 2 characters).</span>
+        <div class="two-col-layout">
+          <div class="clean-list-card">
+            <h3>Academic &amp; Teaching Experience</h3>
+            <div class="entry">
+              <div class="entry-top">
+                <strong>Teaching Faculty (NLP &amp; Mathematical Foundations)</strong>
+                <span>Gujarat University</span>
+              </div>
+              <p>Deliver postgraduate lectures, hands-on coding demonstrations, and assessments for M.Sc. AI &amp; ML cohorts.</p>
             </div>
-
-            <div class="form-group">
-              <input type="email" id="contact-email" class="form-input" placeholder=" " required>
-              <label for="contact-email" class="form-label">Email Address</label>
-              <span class="error-msg" id="email-error">Please enter a valid email address.</span>
+            <div class="entry">
+              <div class="entry-top">
+                <strong>M.Sc. in Artificial Intelligence &amp; Machine Learning</strong>
+                <span>2024 &ndash; 2026</span>
+              </div>
+              <p>Gujarat University, Ahmedabad &mdash; First Class (74.50%). Research focused on Computer Vision, Signal Telemetry, and Deep Reinforcement Learning.</p>
             </div>
-
-            <div class="form-group">
-              <textarea id="contact-message" class="form-input" rows="5" placeholder=" " required></textarea>
-              <label for="contact-message" class="form-label">Your Message</label>
-              <span class="error-msg" id="message-error">Please enter a message (min. 10 characters).</span>
+            <div class="entry">
+              <div class="entry-top">
+                <strong>B.Sc. in Mathematics</strong>
+                <span>2018 &ndash; 2021</span>
+              </div>
+              <p>Gujarat Art and Science College, Ahmedabad &mdash; Linear Algebra, Calculus, Probability, and Numerical Computation (CGPA: 6.12).</p>
             </div>
+          </div>
 
-            <button type="submit" class="btn btn-primary" id="btn-submit-contact">
-              <span class="submit-btn-content">
-                <span class="spinner" id="form-spinner"></span>
-                <span class="btn-text" id="form-btn-text">Send Message</span>
-              </span>
-            </button>
-          </form>
-
-          <!-- Success overlay inside the form card -->
-          <div class="form-success-overlay" id="form-success-screen">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path>
-              <polyline points="22 4 12 14.01 9 11.01"></polyline>
-            </svg>
-            <h3>Message Sent Successfully!</h3>
-            <p>Thank you for reaching out! Vicky will get back to you shortly.</p>
+          <div class="clean-list-card">
+            <h3>Certifications &amp; Awards</h3>
+            <div class="entry">
+              <div class="entry-top">
+                <strong>Best Deeptech Startup &mdash; MIT India IPS 2026</strong>
+                <a href="https://vicky-verma-aiml.github.io/cv-rl-traffic-control-agent/docs/MIT_IPS_2026_Best_Deeptech_Award.jpg" target="_blank" rel="noopener">Award &nearr;</a>
+              </div>
+              <p>Recognized at the Industry Institute Partnership Summit 2026 for the CV-RL Traffic Control system.</p>
+            </div>
+            <div class="entry">
+              <div class="entry-top">
+                <strong>Runner-Up &mdash; UDGAM IAC 2026 (IITRAM Ahmedabad)</strong>
+                <a href="https://drive.google.com/file/d/1WtmSNVTEJ8PnCstDej2ACv4oROo98fYf/view?usp=sharing" target="_blank" rel="noopener">Certificate &nearr;</a>
+              </div>
+              <p>Industry-Academia Conclave Pitch Your Idea Competition (Feb 2026).</p>
+            </div>
+            <div class="entry">
+              <div class="entry-top">
+                <strong>IIT Roorkee PG Program in GenAI / Agentic AI &amp; ML</strong>
+                <a href="https://drive.google.com/file/d/10molbKeldoMPrA8TwzdkMj5_paENKTnI/view?usp=sharing" target="_blank" rel="noopener">Certificate &nearr;</a>
+              </div>
+              <p>Futurense Technologies (Mar 2026) &mdash; LLMs, LangChain, and Agentic Workflows.</p>
+            </div>
+            <div class="entry">
+              <div class="entry-top">
+                <strong>Gen AI Engineering Mastermind &mdash; Outskill</strong>
+                <a href="https://drive.google.com/file/d/1Fdjq0Hj83qp_7AGAlq-HFLtJoKt1okZy/view?usp=sharing" target="_blank" rel="noopener">Certificate &nearr;</a>
+              </div>
+              <p>Prompt engineering, RAG pipelines, and generative AI deployment.</p>
+            </div>
           </div>
         </div>
-
       </div>
     </section>
 
+    <!-- TECHNICAL STACK -->
+    <section id="skills" class="section-block">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">CAPABILITIES</div>
+            <h2>Technical Stack</h2>
+          </div>
+        </div>
+
+        <div class="stack-grid">
+          <div class="stack-card">
+            <h4>Computer Vision</h4>
+            <p>YOLOv8, BYTETracker, MediaPipe BlazePose &amp; ObjectDetector, OpenCV, Spatial/Temporal Angle &amp; Flow Extraction</p>
+          </div>
+          <div class="stack-card">
+            <h4>Reinforcement Learning</h4>
+            <p>DQN, Dueling Double DQN (D3QN), PPO, Soft Actor-Critic (SAC), Custom Gymnasium Environments, Stable-Baselines3</p>
+          </div>
+          <div class="stack-card">
+            <h4>ML &amp; Signal Processing</h4>
+            <p>PyTorch, Scikit-learn, NumPy, Pandas, Statistical Z-Score Filtering, Gravity/Gyro Sensor Fusion, Haversine Proximity</p>
+          </div>
+          <div class="stack-card">
+            <h4>Engineering &amp; GenAI</h4>
+            <p>Python, JavaScript (ES6+/WASM), Kotlin (Android), Flask, Streamlit, Leaflet.js, LangChain, RAG, Git &amp; GitHub Pages</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact" class="section-block alt-surface">
+      <div class="container contact-grid">
+        <div>
+          <div class="section-kicker">CONTACT</div>
+          <h2>Open to AI / ML Engineering Roles</h2>
+          <p class="contact-sub">
+            Available for full-time AI/ML Engineer, Computer Vision, and Applied Research roles as well as production ML consulting.
+          </p>
+          <div class="contact-links">
+            <a href="mailto:vermavicky8363328@gmail.com" class="contact-pill">vermavicky8363328@gmail.com</a>
+            <button type="button" id="copy-email-btn" class="btn btn-xs btn-secondary">Copy Email</button>
+          </div>
+          <div class="contact-socials">
+            <a href="https://github.com/Vicky-Verma-AIML" target="_blank" rel="noopener">GitHub &nearr;</a>
+            <a href="https://www.linkedin.com/in/vicky-verma-460379369" target="_blank" rel="noopener">LinkedIn &nearr;</a>
+          </div>
+        </div>
+
+        <form id="portfolio-contact-form" class="contact-form">
+          <div class="form-row">
+            <label for="contact-name">Name</label>
+            <input type="text" id="contact-name" placeholder="Recruiter / Hiring Manager Name" required />
+          </div>
+          <div class="form-row">
+            <label for="contact-email">Email</label>
+            <input type="email" id="contact-email" placeholder="name@company.com" required />
+          </div>
+          <div class="form-row">
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" rows="4" placeholder="Role details or project inquiry..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary" style="width:100%;">Open Email Draft &nearr;</button>
+          <p id="form-feedback" class="form-note"></p>
+        </form>
+      </div>
+    </section>
   </main>
 
-  <!-- Detailed Project Modal Dialog -->
-  <div class="modal" id="project-details-modal">
-    <div class="modal-content">
-      <button class="modal-close" id="modal-close-btn" aria-label="Close details">&times;</button>
-      <div class="modal-img-container">
-        <img src="" alt="" id="modal-project-img">
-      </div>
-      <div class="modal-body">
-        <div class="modal-header">
-          <h3 class="modal-title" id="modal-project-title">Project Title</h3>
-          <div class="modal-meta">
-            <span>Category: <strong id="modal-project-category">Web Apps</strong></span>
-            <span>Stack: <strong id="modal-project-stack">HTML, CSS, JS</strong></span>
-          </div>
-        </div>
-        <p class="modal-desc" id="modal-project-desc">
-          Detailed descriptions will load here.
-        </p>
-        <div class="modal-footer">
-          <a href="#" target="_blank" class="btn btn-primary" id="modal-link-demo">Live Demo</a>
-          <a href="#" target="_blank" class="btn btn-secondary" id="modal-link-github">Source Code</a>
-        </div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Scroll progress & Scroll-to-top button -->
-  <div class="scroll-progress-wrap" id="scroll-to-top-btn" title="Back to top">
-    <svg class="progress-circle" width="100%" height="100%" viewBox="-1 -1 102 102">
-      <path d="M50,1 a49,49 0 0,1 0,98 a49,49 0 0,1 0,-98"/>
-    </svg>
-    <span class="arrow-icon">&#8593;</span>
-  </div>
-
-  <!-- Footer Section -->
-  <footer>
-    <div class="container">
-      <div class="footer-socials">
-        <a href="https://github.com/Vicky-Verma-AIML" target="_blank" class="social-link" aria-label="GitHub">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path></svg>
-        </a>
-        <a href="https://linkedin.com/in/vicky-verma-460379369" target="_blank" class="social-link" aria-label="LinkedIn">
-          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
-        </a>
-      </div>
-      <p class="footer-copy">&copy; 2026 Vicky Verma. All Rights Reserved.</p>
+  <footer class="footer">
+    <div class="container footer-inner">
+      <span>&copy; 2026 Vicky Verma</span>
+      <span>Ahmedabad, Gujarat, India</span>
     </div>
   </footer>
+
+  <!-- PROJECT ARCHITECTURE MODAL -->
+  <div class="modal" id="project-details-modal" role="dialog" aria-modal="true" aria-labelledby="modal-project-title">
+    <div class="modal-content">
+      <button type="button" class="modal-close" id="modal-close-btn" aria-label="Close">&times;</button>
+      <div class="modal-media">
+        <img src="" alt="" id="modal-project-img" />
+      </div>
+      <div class="modal-body">
+        <span class="domain-tag" id="modal-project-category">Category</span>
+        <h3 id="modal-project-title">Project Title</h3>
+        <div class="modal-stack" id="modal-project-stack">Stack</div>
+        <p id="modal-project-desc">Description</p>
+        <div class="modal-footer">
+          <a href="#" target="_blank" rel="noopener" class="btn btn-primary" id="modal-link-demo">Open Live App &nearr;</a>
+          <a href="#" target="_blank" rel="noopener" class="btn btn-secondary" id="modal-link-github">View Source on GitHub</a>
+        </div>
+      </div>
+    </div>
+  </div>
 
   <script src="script.js"></script>
 </body>
