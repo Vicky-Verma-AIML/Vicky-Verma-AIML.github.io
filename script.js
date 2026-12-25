@@ -245,10 +245,10 @@ document.addEventListener('DOMContentLoaded', () => {
     '4': {
       title: 'CV-RL Traffic Control Agent',
       category: 'Reinforcement Learning',
-      stack: 'Python, PyTorch, YOLOv8, BYTETracker, Gymnasium',
-      description: 'An autonomous traffic management system combining real-time computer vision with reinforcement learning. Feeds video streams into YOLOv8 and BYTETracker to estimate lane density and queue lengths. A deep Q-learning (DQN/D3QN/PPO/SAC) agent maps density loads to green-light cycle actions, reducing average intersection waiting times by 30-40%.',
+      stack: 'YOLOv8, BYTETracker, MediaPipe COCO, PyTorch, SAC/PPO/DQN',
+      description: 'An intelligent traffic signal control system validated on Ahmedabad AMC intersection footage (UDGAM 2026 Runner-Up & MIT IPS 2026 Best Deeptech Startup). Combines YOLOv8 + BYTETracker Webster baseline extraction with a live browser COCO vehicle detector (photo/video/webcam) that dynamically updates Red/Green timings per phase and syncs with DQN, D3QN, PPO, and SAC RL policies (+38% throughput, -44% wait time).',
       img: 'assets/traffic-rl.jpg',
-      demo: '#',
+      demo: 'https://vicky-verma-aiml.github.io/cv-rl-traffic-control-agent/',
       github: 'https://github.com/Vicky-Verma-AIML/cv-rl-traffic-control-agent'
     }
   };
